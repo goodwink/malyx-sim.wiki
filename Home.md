@@ -6,7 +6,7 @@ This ISA is loosely inspired by [projects](https://www.cc.gatech.edu/~rama/CS220
 
 | Number | Name | Description | Callee Saved? |
 | ----: | ---- | --- | :---------: |
-| 0 | `$zero` | always zero (by hardware) | :x: |
+| 0 | `$zero` | always zero | :x: |
 | 1 | `$at` | assembler temporary | :x: |
 | 2 | `$v0` | return value | :x: |
 | 3 | `$t0` | temporary value | :x: |
