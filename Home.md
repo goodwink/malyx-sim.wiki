@@ -4,7 +4,7 @@ This ISA is loosely inspired by [projects](https://www.cc.gatech.edu/~rama/CS220
 
 ## Register File
 
-| regno | name | use | callee-save |
+| Number | Name | Description | Callee Saved? |
 | ----: | ---- | --- | :---------: |
 | 0 | `$zero` | always zero (by hardware) | :x: |
 | 1 | `$at` | assembler temporary | :x: |
