@@ -18,10 +18,10 @@ This ISA is loosely inspired by [projects](https://www.cc.gatech.edu/~rama/CS220
 | 9 | `$s1` | saved value | :heavy_check_mark: |
 | 10 | `$s2` | saved value | :heavy_check_mark: |
 | 11 | `$s3` | saved value | :heavy_check_mark: |
-| 12 | `$k0` | reserved for interrupts | :x: |
-| 13 | `$sp` | stack pointer | :heavy_check_mark: |
-| 14 | `$fp` | frame pointer | :heavy_check_mark: |
-| 15 | `$ra` | return address | :heavy_check_mark: |
+| 12 | `$sp` | stack pointer | :heavy_check_mark: |
+| 13 | `$fp` | frame pointer | :heavy_check_mark: |
+| 14 | `$ra` | return address | :heavy_check_mark: |
+| 15 | `$k0` | reserved for interrupts | :x: |
 
 ## Instruction Formats
 
