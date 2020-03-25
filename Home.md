@@ -33,7 +33,7 @@ All instructions are 32-bits in length.  The opcode is always the first 5 bits.
 0         1         2         3
 01234567890123456789012345678901
 --------------------------------
-OOOOOAAAABBBB000000000000000DDDD
+OOOOODDDDAAAA000000000000000BBBB
 ```
 O: Op-code\
 A: Register Operand A\
@@ -46,12 +46,12 @@ D: Destination Register
 0         1         2         3
 01234567890123456789012345678901
 --------------------------------
-OOOOOAAAABBBBIIIIIIIIIIIIIIIIIII
+OOOOODDDDAAAAIIIIIIIIIIIIIIIIIII
 ```
 
 O: Op-code\
 A: Register Operand A\
-B: Register Operand B\
+D: Destination Register\
 I: Immediate value, maximum 19-bits
 
 ### J-type
